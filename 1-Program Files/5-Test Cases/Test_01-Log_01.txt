@@ -1,0 +1,1062 @@
+[INFO] Initializing Secure JSON Command Server...
+[INFO] Port: 8000
+[INFO] Users: 0
+[INFO] Active sessions: 0
+[INFO] Network thread started.
+[INFO] CLI thread started.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 2702
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 2932
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 2995
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 3019
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 3973
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 0
+Active sessions: 0
+Frames: 4420
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 4
+Token (blank uses last token):
+
+5
+Token is invalid.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 2
+Username: Muhammad
+Password: 2775
+Registration successful.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 3
+Username: Muhammad
+Password: 2775
+Login successful.
+Token: c264ba55ebe6900e-5bce3b9cc1feef6d
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 4
+Token (blank uses last token): c264ba55ebe6900e-5bce3b9cc1feef6d
+Token is valid.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 1
+Active sessions: 1
+Frames: 54259
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 66
+Invalid option.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 1
+Active sessions: 1
+Frames: 55785
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 6
+{
+  "result": "pong",
+  "status": "ok"
+}
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 3
+Username: Muhammad
+Password: 2775
+Login successful.
+Token: d4c9f5689d26c3fd-8dec78120b534c20
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 5
+Token (blank uses last token): c264ba55ebe6900e-5bce3b9cc1feef6d
+Logout requested.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 5
+Token (blank uses last token): d4c9f5689d26c3fd-8dec78120b534c20
+Logout requested.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 1
+Active sessions: 0
+Frames: 59121
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 5
+Token (blank uses last token): d4c9f5689d26c3fd-8dec78120b534c20
+Logout requested.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 1
+Active sessions: 0
+Frames: 59378
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 5
+Token (blank uses last token): c264ba55ebe6900e-5bce3b9cc1feef6d
+Logout requested.
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 1
+
+[STATUS]
+Server running: yes
+Users: 1
+Active sessions: 0
+Frames: 59762
+
+=== Secure JSON Command Server ===
+1. Runtime Status
+2. Register User
+3. Login User
+4. Validate Token
+5. Logout Token
+6. Ping
+7. Exit
+Select option: 7
+[INFO] Shutdown requested.
+[INFO] Network thread stopped
