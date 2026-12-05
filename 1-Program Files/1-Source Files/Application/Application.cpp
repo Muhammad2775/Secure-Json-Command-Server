@@ -1,14 +1,7 @@
-#include <format>
-#include <iostream>
-
-#include "System Interface/SystemInterface.hpp"
-
-using namespace std;
+#include <System Interface/SystemInterface.hpp>
 using namespace sjcs;
 
 int main() {
-    // Intentionally empty. All wiring is defined in header contracts and implemented elsewhere.
-    cout<< format("The Application Works!!!");
-    cin.get();
-    return 0;
+    auto app = Application::create(8000);
+    return app ? app->run() : 1;
 }
